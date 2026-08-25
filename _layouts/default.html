@@ -3,32 +3,36 @@
 		<head>
 			<meta charset="utf-8">
 			<meta name="viewport" content="width=device-width, initial-scale=1">
-			<title>{{ page.title }}</title>
-			<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-			<!-- link to main stylesheet -->
-			<link rel="stylesheet" type="text/css" href="/css/main.css">
+			<title>{{ page.title }} · Phil Spray</title>
+			<meta name="description" content="Phil Spray is a content and service designer helping teams make complex experiences clearer.">
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+			<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+			<link rel="stylesheet" href="/css/main.css">
 		</head>
 		<body>
 			<a class="skip-link" href="#content">Skip to content</a>
-			<nav aria-label="Primary">
-	    		<ul>
-	        		<li><a href="/">Home</a></li>
-		        	<li><a href="/about">About</a></li>
-				<li><a href="/contact">Contact</a></li>
-	    		</ul>
-			</nav>
+			<header class="site-header container">
+				<a class="wordmark" href="/" aria-label="Phil Spray home">PS<span>.</span></a>
+				<nav aria-label="Primary">
+					<a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+					<a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+					<a href="/contact/"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a>
+				</nav>
+			</header>
 			<main id="content" class="container">
             
 			{{ content }}
 
-			</main><!-- /.container -->
-			<footer>
-	    		<ul>
-				<li><a href="https://linkedin.com/in/philspray" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-				<li><a href="https://bsky.app/profile/philspray.uk" target="_blank" rel="me noopener noreferrer">Bluesky</a></li>
-				<li><a href="https://mastodon.me.uk/@philspray" target="_blank" rel="me noopener noreferrer">Mastodon</a></li>
-				<li><a href="mailto:hello@philspray.uk">Email</a></li>
-			</ul>
+			</main>
+			<footer class="site-footer container">
+				<p>Digital design and communication.</p>
+				<div class="footer-links">
+					<a href="https://linkedin.com/in/philspray" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+					<a href="https://threads.net/philspray" target="_blank" rel="noopener noreferrer">Threads</a>
+					<a href="https://bsky.app/profile/philspray.uk" target="_blank" rel="me noopener noreferrer">Bluesky</a>
+					<a href="mailto:me@philspray.uk">Email</a>
+				</div>
 			</footer>
 		</body>
 	</html>
