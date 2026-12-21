@@ -22,6 +22,8 @@ const path = Astro.url.pathname;
 				<nav aria-label="Primary">
 					<a href="/" aria-current={path === "/" ? "page" : undefined}>Home</a>
 					<a href="/about/" aria-current={path === "/about/" ? "page" : undefined}>About</a>
+					<a href="/notes/" aria-current={path.startsWith("/notes/") ? "page" : undefined}>Notes</a>
+					<a href="/now/" aria-current={path === "/now/" ? "page" : undefined}>Now</a>
 					<a href="/contact/" aria-current={path === "/contact/" ? "page" : undefined}>Contact</a>
 				</nav>
 			</header>
