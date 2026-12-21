@@ -1,2 +1,4 @@
-_site/
+dist/
+.astro/
 node_modules/
+_site/

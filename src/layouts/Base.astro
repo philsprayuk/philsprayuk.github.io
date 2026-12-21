@@ -1,28 +1,33 @@
+---
+import '../styles/main.css';
+
+const { title } = Astro.props;
+const path = Astro.url.pathname;
+---
 <!DOCTYPE html>
 	<html lang="en">
 		<head>
 			<meta charset="utf-8">
 			<meta name="viewport" content="width=device-width, initial-scale=1">
-			<title>{{ title }} · Phil Spray</title>
+			<title>{title} · Phil Spray</title>
 			<meta name="description" content="Phil Spray helps purpose-led organisations make complex ideas clear across content, services and digital channels.">
 			<link rel="preconnect" href="https://fonts.googleapis.com">
 			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 			<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-			<link rel="stylesheet" href="/css/main.css">
 		</head>
 		<body>
 			<a class="skip-link" href="#content">Skip to content</a>
 			<header class="site-header container">
 				<a class="wordmark" href="/" aria-label="Phil Spray home">PS<span>.</span></a>
 				<nav aria-label="Primary">
-					<a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
-					<a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
-					<a href="/contact/"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a>
+					<a href="/" aria-current={path === "/" ? "page" : undefined}>Home</a>
+					<a href="/about/" aria-current={path === "/about/" ? "page" : undefined}>About</a>
+					<a href="/contact/" aria-current={path === "/contact/" ? "page" : undefined}>Contact</a>
 				</nav>
 			</header>
 			<main id="content" class="container">
             
-			{{ content }}
+			<slot />
 
 			</main>
 			<footer class="site-footer container">
