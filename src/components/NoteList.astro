@@ -1,12 +1,11 @@
 ---
 const { notes } = Astro.props;
-const icons = { seedling: '🌱', budding: '🌿', evergreen: '🌳' };
 ---
 <ul class="note-list">
   {notes.map((note) => (
-    <li>
+    <li class={note.data.stage}>
       <a href={`/notes/${note.id}/`}>{note.data.title}</a>
-      <span class="stage"><span aria-hidden="true">{icons[note.data.stage]}</span> {note.data.stage}</span>
+      <span class="stage">{note.data.stage}</span>
     </li>
   ))}
 </ul>
