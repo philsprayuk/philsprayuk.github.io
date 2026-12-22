@@ -1,0 +1,9 @@
+<ul class="note-list">
+  {% assign notes = site.notes | sort: "tended" | reverse %}
+  {% for note in notes %}
+  <li class="{{ note.stage }}">
+    <a href="{{ note.url }}">{{ note.title }}</a>
+    <span class="stage">{{ note.stage }}</span>
+  </li>
+  {% endfor %}
+</ul>

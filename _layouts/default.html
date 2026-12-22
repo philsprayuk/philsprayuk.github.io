@@ -14,6 +14,8 @@
 				<nav aria-label="Primary">
 					<a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
 					<a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+					<a href="/notes/"{% if page.url contains "/notes/" %} aria-current="page"{% endif %}>Notes</a>
+					<a href="/now/"{% if page.url == "/now/" %} aria-current="page"{% endif %}>Now</a>
 					<a href="/contact/"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a>
 				</nav>
 			</header>

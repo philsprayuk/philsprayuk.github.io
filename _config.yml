@@ -1,2 +1,12 @@
 name: Phil Spray, Content Designer
 markdown: kramdown
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name/
+defaults:
+  - scope:
+      path: ""
+      type: notes
+    values:
+      layout: note
