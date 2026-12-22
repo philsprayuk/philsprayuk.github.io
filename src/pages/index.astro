@@ -1,15 +1,11 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import NoteList from '../components/NoteList.astro';
-
-const notes = (await getCollection('notes')).sort((a, b) => b.data.tended - a.data.tended).slice(0, 3);
 ---
-<Base title="Phil Spray — Digital communications">
+<Base title="Phil Spray — Design and communication">
 <section class="home-hero">
 	<div>
 		<h1>Hello, I’m Phil. I like making tricky things clear.</h1>
-		<p class="hero-lede">I work in content, service and digital design, helping organisations with a purpose explain things in a way people can use.</p>
+		<p class="hero-lede">I’m a designer and communicator. I help organisations with a purpose say things clearly and design things that are easy to use.</p>
 		<p class="hero-meta">Away from the desk you’ll find me walking, reading or enjoying a local pint.</p>
 		<a class="button" href="/about/">More about me</a>
 	</div>
@@ -24,21 +20,15 @@ const notes = (await getCollection('notes')).sort((a, b) => b.data.tended - a.da
 <section class="practice" aria-labelledby="practice-title">
 	<h2 id="practice-title">What I get up to at work</h2>
 	<div class="practice-list">
-		<div><h3>Finding the words</h3><p>I work out what really matters, then say it plainly, whether that’s one page or a whole plan.</p></div>
-		<div><h3>Making things easier</h3><p>I like taking a confusing website, email or service and making it less of a headache.</p></div>
-		<div><h3>Getting people together</h3><p>I help teams untangle big ideas into something they can actually make and look after.</p></div>
+		<div><h3>Telling the story</h3><p>I work out what really matters and who needs to hear it, whether that’s for one announcement or a whole communications plan.</p></div>
+		<div><h3>Designing what people use</h3><p>I like taking a confusing website or service and redesigning the journey, layout and content so it’s less of a headache.</p></div>
+		<div><h3>Getting people together</h3><p>Design and communication work best together, so I help teams untangle big ideas and agree what to make.</p></div>
 	</div>
-</section>
-
-<section class="garden" aria-labelledby="garden-title">
-	<h2 id="garden-title">Growing in the garden</h2>
-	<NoteList notes={notes} />
-	<a class="button" href="/notes/">All notes</a>
 </section>
 
 <section class="home-contact" aria-labelledby="contact-title">
 	<h2 id="contact-title">Come and say hello.</h2>
-	<p>I’m always up for a chat about words, design or a good walk.</p>
+	<p>I’m always up for a chat about design, communication or a good walk.</p>
 	<a class="button" href="/contact/">Social links and email</a>
 </section>
 </Base>

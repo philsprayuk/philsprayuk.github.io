@@ -37,18 +37,11 @@ nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 .button { display: inline-block; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 700; padding: 13px 24px; border-radius: 99px; }
 .button:hover { background: var(--leaf); }
 
-.practice, .garden { padding-block: 0 88px; }
+.practice { padding-block: 0 88px; }
 .practice-list { margin-top: 36px; }
 .practice-list > div { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; padding-block: 30px; border-top: 2px solid var(--ink); }
 .practice-list p { margin: 0; max-width: 52ch; }
 
-.note-list { list-style: none; padding: 0; margin: 32px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-.note-list li { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; padding: 22px; background: var(--lilac); border-radius: 120px 12px 12px 12px; }
-.note-list li.budding { background: var(--sun); }
-.note-list li.evergreen { background: var(--leaf); color: var(--paper); }
-.note-list li.evergreen a { color: var(--paper); }
-.note-list a { margin-top: 44px; color: var(--ink); font: 700 1.6rem/1.1 var(--display); }
-.stage { font-size: .9rem; }
 
 .home-contact { background: var(--ink); color: var(--paper); border-radius: 28px; padding: clamp(28px, 6vw, 72px); margin-bottom: 40px; }
 .home-contact .button { background: var(--sun); color: var(--ink); }
@@ -57,7 +50,6 @@ nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 .page-content { max-width: 860px; padding-block: 48px 96px; }
 .page-content h1 { margin-bottom: 40px; }
 .page-content p, .page-content li { max-width: 65ch; }
-.page-content .eyebrow { display: inline-block; background: var(--lilac); border-radius: 99px; padding: 2px 14px; }
 
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; padding-block: 24px 32px; font-size: 1rem; }
 .site-footer p { margin: 0; }
@@ -77,8 +69,5 @@ h2::after { content: ""; display: block; width: 150px; height: 14px; margin-top:
 .button { border-radius: 30px 22px 28px 18px; transition: transform .2s; }
 .button:hover { transform: rotate(-2deg); }
 .practice-list > div { border-top: 3px dotted var(--leaf); }
-.note-list li:nth-child(3n+1) { rotate: -1.5deg; }
-.note-list li:nth-child(3n+2) { rotate: 1.2deg; background: #cfe6b8; }
-.note-list li:nth-child(3n) { rotate: -.6deg; }
 .home-contact { border-radius: 60px 24px 70px 30px; }
 @media (prefers-reduced-motion: reduce) { .button { transition: none; } }
