@@ -8,10 +8,10 @@ const notes = (await getCollection('notes')).sort((a, b) => b.data.tended - a.da
 <Base title="Phil Spray — Digital communications">
 <section class="home-hero">
 	<div>
-		<h1>Make complex ideas clear.</h1>
-		<p class="hero-lede">I help purpose-led organisations communicate clearly through content, service and digital design.</p>
-		<p class="hero-meta">Digital design and communication. Based in the UK.</p>
-		<a class="button" href="/about/">About my work</a>
+		<h1>Hello, I’m Phil. I like making tricky things clear.</h1>
+		<p class="hero-lede">I work in content, service and digital design, helping organisations with a purpose explain things in a way people can use.</p>
+		<p class="hero-meta">Away from the desk you’ll find me walking, reading or enjoying a local pint.</p>
+		<a class="button" href="/about/">More about me</a>
 	</div>
 	<svg class="tangle" viewBox="0 0 320 420" aria-hidden="true">
 		<circle cx="225" cy="85" r="62" class="sun"/>
@@ -22,23 +22,23 @@ const notes = (await getCollection('notes')).sort((a, b) => b.data.tended - a.da
 </section>
 
 <section class="practice" aria-labelledby="practice-title">
-	<h2 id="practice-title">What I work on</h2>
+	<h2 id="practice-title">What I get up to at work</h2>
 	<div class="practice-list">
-		<div><h3>Shape the message</h3><p>Finding the clearest way to explain what matters, from a single piece of content to a whole communications approach.</p></div>
-		<div><h3>Improve the experience</h3><p>Making websites, services, emails and digital products easier for people to understand and use.</p></div>
-		<div><h3>Bring teams together</h3><p>Turning complex ideas into practical content and experiences that teams can confidently deliver and maintain.</p></div>
+		<div><h3>Finding the words</h3><p>I work out what really matters, then say it plainly, whether that’s one page or a whole plan.</p></div>
+		<div><h3>Making things easier</h3><p>I like taking a confusing website, email or service and making it less of a headache.</p></div>
+		<div><h3>Getting people together</h3><p>I help teams untangle big ideas into something they can actually make and look after.</p></div>
 	</div>
 </section>
 
 <section class="garden" aria-labelledby="garden-title">
-	<h2 id="garden-title">From the garden</h2>
+	<h2 id="garden-title">Growing in the garden</h2>
 	<NoteList notes={notes} />
 	<a class="button" href="/notes/">All notes</a>
 </section>
 
 <section class="home-contact" aria-labelledby="contact-title">
-	<h2 id="contact-title">Find me elsewhere.</h2>
-	<p>Want to stay in touch?</p>
+	<h2 id="contact-title">Come and say hello.</h2>
+	<p>I’m always up for a chat about words, design or a good walk.</p>
 	<a class="button" href="/contact/">Social links and email</a>
 </section>
 </Base>

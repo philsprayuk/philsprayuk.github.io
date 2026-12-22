@@ -5,7 +5,7 @@
   --leaf: #1d6b43;
   --sun: #f5b82e;
   --lilac: #d5c8f5;
-  --display: "Bricolage Grotesque Variable", sans-serif;
+  --display: "Shantell Sans Variable", sans-serif;
   --pad: clamp(20px, 5vw, 56px);
 }
 * { box-sizing: border-box; }
@@ -15,7 +15,7 @@ main { flex: 1; }
 a { color: var(--leaf); text-underline-offset: 4px; }
 a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 h1, h2, h3 { font-family: var(--display); line-height: 1; margin: 0; letter-spacing: -.02em; text-wrap: balance; }
-h1 { font-size: clamp(3.4rem, 9vw, 7.5rem); font-weight: 800; line-height: .92; }
+h1 { font-size: clamp(2.7rem, 6vw, 5rem); font-weight: 700; line-height: 1.05; }
 h2 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 700; }
 h3 { font-size: 1.7rem; font-weight: 700; }
 
@@ -71,3 +71,14 @@ nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
   .practice-list > div { grid-template-columns: 1fr; gap: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { .stem { animation: none; } }
+
+/* hand-made touches */
+h2::after { content: ""; display: block; width: 150px; height: 14px; margin-top: 10px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 14'%3E%3Cpath d='M3 9q12-9 24 0t24 0t24 0t24 0t24 0t24-1' fill='none' stroke='%23f5b82e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; }
+.button { border-radius: 30px 22px 28px 18px; transition: transform .2s; }
+.button:hover { transform: rotate(-2deg); }
+.practice-list > div { border-top: 3px dotted var(--leaf); }
+.note-list li:nth-child(3n+1) { rotate: -1.5deg; }
+.note-list li:nth-child(3n+2) { rotate: 1.2deg; background: #cfe6b8; }
+.note-list li:nth-child(3n) { rotate: -.6deg; }
+.home-contact { border-radius: 60px 24px 70px 30px; }
+@media (prefers-reduced-motion: reduce) { .button { transition: none; } }
