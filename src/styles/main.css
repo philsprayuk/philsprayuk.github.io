@@ -26,14 +26,10 @@ nav a { color: var(--ink); text-decoration: none; padding: 4px 11px; border-radi
 nav a:hover { background: var(--lilac); }
 nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 
-.home-hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center; padding-block: 48px 88px; }
+.home-hero { max-width: 1180px; padding-block: 48px 88px; }
+.home-hero h1 { max-width: 18ch; }
 .hero-lede { font-size: 1.35rem; max-width: 30ch; margin: 32px 0 8px; }
 .hero-meta { color: var(--muted); margin: 0 0 30px; }
-.tangle { width: 100%; max-width: 340px; justify-self: center; }
-.sun { fill: var(--sun); }
-.stem { fill: none; stroke: var(--ink); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 1; animation: grow 2.2s ease-in-out both; }
-.leaf { fill: var(--leaf); }
-@keyframes grow { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 .button { display: inline-block; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 700; padding: 13px 24px; border-radius: 99px; }
 .button:hover { background: var(--leaf); }
 
@@ -58,11 +54,9 @@ nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 .skip-link:focus { left: 16px; top: 16px; background: var(--paper); padding: 8px 12px; z-index: 9; }
 
 @media (max-width: 720px) {
-  .home-hero { grid-template-columns: 1fr; padding-top: 24px; }
-  .tangle { max-width: 220px; }
+  .home-hero { padding-top: 24px; }
   .practice-list > div { grid-template-columns: 1fr; gap: 10px; }
 }
-@media (prefers-reduced-motion: reduce) { .stem { animation: none; } }
 
 /* hand-made touches */
 h2::after { content: ""; display: block; width: 150px; height: 14px; margin-top: 10px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 14'%3E%3Cpath d='M3 9q12-9 24 0t24 0t24 0t24 0t24 0t24-1' fill='none' stroke='%23f5b82e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; }
@@ -71,3 +65,16 @@ h2::after { content: ""; display: block; width: 150px; height: 14px; margin-top:
 .practice-list > div { border-top: 3px dotted var(--leaf); }
 .home-contact { border-radius: 60px 24px 70px 30px; }
 @media (prefers-reduced-motion: reduce) { .button { transition: none; } }
+
+/* contact form */
+.contact-form { display: flex; flex-direction: column; align-items: flex-start; max-width: 34rem; }
+.contact-form label { font-weight: 700; margin: 18px 0 6px; }
+.contact-form input, .contact-form textarea { width: 100%; font: inherit; color: var(--ink); background: #fff; border: 2px solid var(--ink); border-radius: 10px; padding: 10px 12px; }
+.contact-form textarea { resize: vertical; }
+.contact-form input:focus-visible, .contact-form textarea:focus-visible, .contact-form button:focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; }
+.contact-form .gotcha { display: none; }
+.contact-form button { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.contact-form button:disabled { opacity: .6; cursor: wait; }
+.contact-form [data-fs-success], .contact-form > div[data-fs-error] { width: 100%; margin-top: 18px; }
+.form-note { font-size: 1rem; color: var(--muted); }
+.elsewhere { font-size: 2rem; margin: 64px 0 24px; }
