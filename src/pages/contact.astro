@@ -4,11 +4,40 @@ import Base from '../layouts/Base.astro';
 <Base title="Contact Phil Spray">
 <div class="page-content">
         <h1>Contact</h1>
-        <p>Come and say hello. I’m happy to chat about design, communication or a good walk. Email is a good place to start, or find me on any of these.</p>
-        <p><strong>Email</strong><br><a href="mailto:me@philspray.uk">me@philspray.uk</a></p>
+        <p>Come and say hello. I’m happy to chat about design, communication or a good walk. Send me a message, or find me on any of these.</p>
+
+        <form id="contact-form" class="contact-form" action="https://formspree.io/f/myejbenz" method="POST">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required data-fs-field>
+                <span data-fs-error="name"></span>
+
+                <label for="email">Your email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" required data-fs-field>
+                <span data-fs-error="email"></span>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required data-fs-field></textarea>
+                <span data-fs-error="message"></span>
+
+                <input type="hidden" name="_subject" value="New message from philspray.uk">
+                <input type="text" name="_gotcha" class="gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                <p class="form-note">Your details are sent to me using Formspree, and I’ll only use them to reply.</p>
+                <button type="submit" class="button" data-fs-submit-btn>Send message</button>
+
+                <div data-fs-success role="status">Thanks, your message has been sent.</div>
+                <div data-fs-error role="alert"></div>
+        </form>
+
+        <h2 class="elsewhere">Elsewhere</h2>
         <p><strong>LinkedIn</strong><br><a href="https://linkedin.com/in/philspray" target="_blank" rel="noopener noreferrer">linkedin.com/in/philspray</a></p>
         <p><strong>Threads</strong><br><a href="https://threads.net/philspray" target="_blank" rel="noopener noreferrer">threads.net/philspray</a></p>
         <p><strong>Bluesky</strong><br><a href="https://bsky.app/profile/philspray.uk" target="_blank" rel="me noopener noreferrer">@philspray.uk</a></p>
         <p><strong>Mastodon</strong><br><a href="https://mastodon.me.uk/@philspray" target="_blank" rel="me noopener noreferrer">mastodon.me.uk/@philspray</a></p>
 </div>
 </Base>
+
+<script>
+        import { initForm } from '@formspree/ajax/dist/index.mjs'; // the package root resolves to its CDN build
+        initForm({ formElement: '#contact-form', formId: 'myejbenz' });
+</script>

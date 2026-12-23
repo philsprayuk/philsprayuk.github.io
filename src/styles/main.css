@@ -71,3 +71,16 @@ h2::after { content: ""; display: block; width: 150px; height: 14px; margin-top:
 .practice-list > div { border-top: 3px dotted var(--leaf); }
 .home-contact { border-radius: 60px 24px 70px 30px; }
 @media (prefers-reduced-motion: reduce) { .button { transition: none; } }
+
+/* contact form */
+.contact-form { display: flex; flex-direction: column; align-items: flex-start; max-width: 34rem; }
+.contact-form label { font-weight: 700; margin: 18px 0 6px; }
+.contact-form input, .contact-form textarea { width: 100%; font: inherit; color: var(--ink); background: #fff; border: 2px solid var(--ink); border-radius: 10px; padding: 10px 12px; }
+.contact-form textarea { resize: vertical; }
+.contact-form input:focus-visible, .contact-form textarea:focus-visible, .contact-form button:focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; }
+.contact-form .gotcha { display: none; }
+.contact-form button { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.contact-form button:disabled { opacity: .6; cursor: wait; }
+.contact-form [data-fs-success], .contact-form > div[data-fs-error] { width: 100%; margin-top: 18px; }
+.form-note { font-size: 1rem; color: var(--muted); }
+.elsewhere { font-size: 2rem; margin: 64px 0 24px; }
